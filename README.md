@@ -1,10 +1,4 @@
-# EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name: Prethal sri S| | **Reg. No.: 26000045 | |
-|---|---|---|---|
-| **Date:3.12.2026**| | **Batch / Section:26ODJ153** | |
-
----
 
 ## AIM
 
